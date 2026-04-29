@@ -1,0 +1,10 @@
+shard-spec: 0.2.0
+version: 0.1.0
+name: NUU Docs
+shorthand: ndocs
+description: NUU Docs shard
+
+install:
+  - source: inst-ndocs-test.md
+    dest: Mesh/YAY.md
+    mode: force
